@@ -1,5 +1,5 @@
 [project]
-name = "litmus-mcp-server"
+name = "iflow-mcp_litmusautomation-litmus-mcp-server"
 version = "0.1.0"
 description = "Litmus MCP Server"
 readme = "README.md"
@@ -13,6 +13,9 @@ dependencies = [
     "pandas>=2.3.3",
     "python-multipart>=0.0.20",
 ]
+
+[project.scripts]
+litmus-mcp-server = "src.server:run_stdio_server"
 
 [dependency-groups]
 cve-patches = [
